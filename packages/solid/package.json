@@ -13,11 +13,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ZerNico/base-ui-solid.git",
+    "url": "git+https://github.com/byzeni/base-ui-solid.git",
     "directory": "packages/solid"
   },
   "bugs": {
-    "url": "https://github.com/ZerNico/base-ui-solid/issues"
+    "url": "https://github.com/byzeni/base-ui-solid/issues"
   },
   "type": "module",
   "scripts": {

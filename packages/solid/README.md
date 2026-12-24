@@ -18,16 +18,16 @@ The package ships its JSX source under the `solid` export condition, so `vite-pl
 
 ## Documentation
 
-The documentation lives in the [repository](https://github.com/ZerNico/base-ui-solid/tree/main/docs).
+The documentation lives in the [repository](https://github.com/byzeni/base-ui-solid/tree/main/docs).
 
 ## Contributing
 
-Read the [repository README](https://github.com/ZerNico/base-ui-solid#readme) to learn how the port works and how to build and test your changes.
+Read the [repository README](https://github.com/byzeni/base-ui-solid#readme) to learn how the port works and how to build and test your changes.
 
 ## Changelog
 
-The [releases](https://github.com/ZerNico/base-ui-solid/releases) list what changed in each version.
+The [releases](https://github.com/byzeni/base-ui-solid/releases) list what changed in each version.
 
 ## License
 
-This project is licensed under the terms of the [MIT license](https://github.com/ZerNico/base-ui-solid/blob/main/LICENSE). It includes code from Base UI, copyright Material-UI SAS.
+This project is licensed under the terms of the [MIT license](https://github.com/byzeni/base-ui-solid/blob/main/LICENSE). It includes code from Base UI, copyright Material-UI SAS.
